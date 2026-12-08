@@ -1,0 +1,21 @@
+feature,importance
+prev_violation_count,0.32735065526942436
+days_since_last,0.1541134164778355
+prior_fail_rate,0.1297231593836343
+month,0.096153132035986
+prior_fail_count,0.08851539016685527
+prior_inspections,0.06471457798763748
+risk_level,0.029591445204888562
+Facility: Grocery & Retail,0.029544459023491513
+Facility: Restaurant,0.017158746775595014
+Facility: Daycare & Children,0.01637539278601916
+Facility: School,0.012668252420684
+is_first_inspection,0.011315773382697836
+Facility: Catering & Shared Kitchen,0.008146246536775698
+Facility: Healthcare & Senior Care,0.005865957231433999
+Facility: Bakery,0.0045908309271324756
+prev_fail,0.0022129474170809274
+Facility: Special Event & Venue,0.0015561327354393286
+Facility: Mobile Food,0.0003807360682970926
+Facility: Other,2.274816909150377e-05
+Facility: Unknown,0.0

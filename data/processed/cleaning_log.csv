@@ -1,0 +1,7 @@
+Step,Rows before,Rows after,Rows removed
+Keep inspections from 1 July 2018 onward,318460,145581,172879
+Remove non-inspection results,145581,122128,23453
+Remove 'Non-Inspection' type records,122128,122108,20
+Remove identical records with different IDs,122108,122102,6
+Remove same establishment / date / type duplicates,122102,122035,67
+Total,318460,122035,196425

@@ -1,0 +1,5 @@
+Capacity,Inspections,Failures found - current,Failures found - rule-based,Failures found - model,Hit rate - current (%),Hit rate - model (%),Extra failures vs current,Lift (model / current)
+10%,1373,307,445,497,22.4,36.2,190,1.62
+20%,2746,615,879,921,22.4,33.5,306,1.5
+30%,4119,922,1226,1332,22.4,32.3,410,1.44
+50%,6865,1536,1819,1987,22.4,28.9,450,1.29

@@ -1,0 +1,15 @@
+,Before (raw),After (processed)
+Rows (inspections),"318,460","122,035"
+Columns,17,35
+Period,Jan 2010 – Nov 2026,Jul 2018 – Nov 2026
+Records without a completed inspection,"45,112",0
+Duplicate records (found in 3.6),73,0
+Missing values (all cells),"101,354","2,145"
+Missing values in model features,n/a,0
+Facility type labels,527,11 groups
+Inspection type labels,110,8 groups
+City labels,96,51
+Date / zip / licence types,text / decimal / decimal,datetime / text / integer
+Violations,Free text,"Count per inspection + table of 505,161 violations"
+Target variable,Not defined,fail (fail rate 22.7%)
+Engineered features,0,21
